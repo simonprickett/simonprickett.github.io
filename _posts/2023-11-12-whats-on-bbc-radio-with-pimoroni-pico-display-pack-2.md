@@ -35,7 +35,7 @@ Other radio stations can get this right, for example when we're listening to an 
 I decided this was something I wanted to fix for myself, by adding a small companion screen/device that can sit next to the Echo Show, pull the information from the BBC somehow and display it.  So I made something that allows us to switch between the four BBC stations that we mostly listen to and which will show us the missing information... we'll see how this works next, but first here's a demo (this video has no sound to avoid copyright strikes on YouTube):
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/BcLZgDzzvOg?si=VotwlJyqK1PsAm-2" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/BcLZgDzzvOg?si=VotwlJyqK1PsAm-2&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 How did I build this and what did I use?  Let's dig in...

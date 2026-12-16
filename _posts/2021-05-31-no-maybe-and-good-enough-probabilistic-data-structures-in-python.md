@@ -10,7 +10,7 @@ In this talk that I produced for Pycon USA 2021 I take a look at the Hyperloglog
 You can watch the video here, the article that follows is a transcript of the talk:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/hM1JPkEUtks" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/hM1JPkEUtks?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 I also recently did an extended version of this talk for the Developers BR Meetup group in Brazil.  Scroll down to the bottom of the page to see that version.
@@ -263,7 +263,7 @@ Hope you enjoyed this, and I'd love to hear what you build!
 I subsequently gave a longer version of this talk for the [Developers BR meetup group](https://www.meetup.com/DevelopersBR/).  They very kindly put it on their YouTube channel and you can watch it here:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/F_YlClC8aF0" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/F_YlClC8aF0?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 # Shorter Version for Pycon MEA 2022
@@ -271,7 +271,7 @@ I subsequently gave a longer version of this talk for the [Developers BR meetup 
 Here's a shorter, in person, version of this talk that I gave at Pycon MEA 2022 in Dubai.  This was part of the larger GitEx Global event, you can watch it on their YouTube channel:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/tqy8WtjBe1Q?si=O2HPuEw79JT-ZSkv" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/tqy8WtjBe1Q?si=O2HPuEw79JT-ZSkv&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ---

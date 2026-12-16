@@ -37,13 +37,13 @@ This is what the project looked like at the end of day five... we had a Raspberr
 Here's the videos I made... beginning of course with a bit of an introduction and day one's box: setting up the Pi Pico H, installing MicroPython and running some tests.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/HTT3DYCTJxk?si=lQwsuMj7WQvhq0Ti&start=21" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/HTT3DYCTJxk?si=lQwsuMj7WQvhq0Ti&start=21&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Day two's box contained some LEDs, so I wired those up and learned how to use GPIO pins as outputs from MicroPython.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/5awZ40iZFl8?si=YLyjOT8UxqHDfFUS&start=23" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/5awZ40iZFl8?si=YLyjOT8UxqHDfFUS&start=23&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 {% include coffee-cta.html %}
@@ -51,13 +51,13 @@ Day two's box contained some LEDs, so I wired those up and learned how to use GP
 Day three introduced the use of GPIO pins for inputs by adding three buttons and associated wiring.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/TEizkk5kzgU?si=gzD7IXe7AfvqS394&start=23" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/TEizkk5kzgU?si=gzD7IXe7AfvqS394&start=23&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 In the first video covering two days, I tackled days four and five together.  I mis-wired the potentiometer for day four which resulted in a smaller range of values than expected, then added a buzzer for day five.  After some help from the audience on Twitter, I've fixed the potentiometer wiring and will quickly revisit that in the next episode.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/c19bse5KMwY?si=FQ035eMD6jTInWGg&start=22" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/c19bse5KMwY?si=FQ035eMD6jTInWGg&start=22&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Thank you!!
@@ -67,19 +67,19 @@ Thank you!!
 While completing days six and seven I revisited day four to show the potentiometer working properly.  For day six we learned about a light sensor and in day seven we created a motion alarm with a mini PIR sensor...  sadly this video suffers from some stalling of the cameras and desktop sharing that I'm putting down to experimenting with using the Firefox browser for StreamYard... I won't do that again, it's back to Chrome for future streams.  This is partly why I'm doing this series - shake down and refine the streaming setup.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/7_OI6ltq6Ks?si=jQ8lYmw5PKyKHVFC&start=24" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/7_OI6ltq6Ks?si=jQ8lYmw5PKyKHVFC&start=24&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 I tackled days eight, nine and ten in the same stream so that I could finish all twelve projects by Christmas.  On these days, we looked at a temperature sensor, a tilt sensor and made a game with a break beam sensor.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/N_1iCx3V7Nw?si=VnklMw-jjUWERmnj&start=23" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/N_1iCx3V7Nw?si=VnklMw-jjUWERmnj&start=23&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 In day 11 we introduced an OLED display and made a game with it. Day 12 was all about Neopixel addressable LEDs.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/FaHv7xBI2Og?si=NIdmrOZYfUNOE4WP&start=20" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/FaHv7xBI2Og?si=NIdmrOZYfUNOE4WP&start=20&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 This was a really fun project to do and I think the Maker Advent Calendar represents good value for money with well written instructions and a nicely planned story arc as you go from day to day.  I bought this with my own money, I wasn't sponsored by The PiHut or anyone else to endorse this.

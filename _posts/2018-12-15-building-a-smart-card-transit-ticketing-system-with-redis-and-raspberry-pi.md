@@ -24,7 +24,7 @@ After some more thinking, I also decided that a good demo should have three diff
 I set forth to build out hardware and software for each of the components and to figure out how to use Redis to make them all talk to each other. This article describes how the system works at a high level. If you want to see a visual demo and run through I also made a video of the finished product...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Q_lmcA1x_Vg" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Q_lmcA1x_Vg?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Let’s take a look at each component of the system in turn.

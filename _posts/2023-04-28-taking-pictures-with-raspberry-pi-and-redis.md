@@ -23,7 +23,7 @@ This was the ninth project in my [Things on Thursdays IoT live streaming series]
 Here's the video run through of the project that I did as a live stream in April 2023:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/OTDZIK55DX0?start=23" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/OTDZIK55DX0?start=23&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 A full explanation of how the project works can be found by watching the video and/or reading the README files in the project's [GitHub repository](https://github.com/simonprickett/redis-pi-camera).  Here's a high level overview...
@@ -120,13 +120,13 @@ Check out the full server/front end code [here](https://github.com/simonprickett
 I'm aiming to use a forthcoming live stream to replace the use of `SCAN` with the [Search capability of Redis Stack](https://redis.io/docs/stack/search/)... check it out on YouTube:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/mcGL6Lk2IXU" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/mcGL6Lk2IXU?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 I've also got a third episode scheduled for June 1st - here I'll try and add a trigger sensor to the capture component and build out some more search functionality in the front end.  Subscribe to get notified when it's live:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/qci-pz8e5nk" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/qci-pz8e5nk?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ## Try it Yourself!

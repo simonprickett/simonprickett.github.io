@@ -26,7 +26,7 @@ The M5Stack range of devices and accessories is available from all the usual mak
 Here are the three videos that I made covering how to use the features of this device from MicroPython.  In the first episode, I showed how to install the MicroPython runtime, connect to a MicroPython REPL on the device and work with the LED matrix and button.  Then, I wrote code to connect to a WiFi network and retrieve the current [Cheerlights](https://cheerlights.com/) color using MQTT.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/bwvli5pEA0A?si=WnZ3IZVyVbxt9PIT&start=23" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/bwvli5pEA0A?si=WnZ3IZVyVbxt9PIT&start=23&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Code for episode one is in the [`first_livestream`](https://github.com/simonprickett/m5stack-atom-micropython/tree/main/first-livestream) folder on GitHub.
@@ -34,7 +34,7 @@ Code for episode one is in the [`first_livestream`](https://github.com/simonpric
 For the second episode I walked through a small [pull request](https://github.com/micropython/micropython/pull/13350) that I made to the MicroPython helper class for the Atom Matrix and we learned about how to operate the accelerometer.  You'll find the code in the [`second-livestream`](https://github.com/simonprickett/m5stack-atom-micropython/tree/main/second-livestream) folder on GitHub.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/-Ej06U2x-i8?si=26UYTrkcRKfD6k_5&start=24" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/-Ej06U2x-i8?si=26UYTrkcRKfD6k_5&start=24&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 {% include coffee-cta.html %}
@@ -42,7 +42,7 @@ For the second episode I walked through a small [pull request](https://github.co
 In episode three I demonstrated how to use the Grove connector on the device to connect and work with three different types of sensor.  These were a light sensor, a DHT11 temperature/humidity sensor and a PIR motion detector.  The MicroPython code to accompany this episode is in the [`third-livestream`](https://github.com/simonprickett/m5stack-atom-micropython/blob/main/third-livestream/main.py) folder on GitHub.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/f3BA2R5eIJU?si=JvC_xbLFRdfPyzfw&start=23" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/f3BA2R5eIJU?si=JvC_xbLFRdfPyzfw&start=23&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 If you want to try this out for yourself or study the code, I've [made it available freely on GitHub](https://github.com/simonprickett/m5stack-atom-micropython).  If you do anything with it, or are building similar projects I'd love to see what you're up to.  ([Contact me here](/contact)).

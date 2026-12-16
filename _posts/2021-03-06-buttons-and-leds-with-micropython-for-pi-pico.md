@@ -41,7 +41,7 @@ Note that the Pi Pico runs 3.3v GPIO, so you'll want the blue and green buttons.
 And here's what the finished project looks like, mounted in a cardboard box that I had to hand :)
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/peegzA0oAnk" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/peegzA0oAnk?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 # Shopping List

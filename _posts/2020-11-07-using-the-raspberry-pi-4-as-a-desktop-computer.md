@@ -124,7 +124,7 @@ Here's my Pi 4 in its new case, up and running as a desktop:
 It's early days to say much about the case, but I'm really pleased with it so far.  Some reviews say the fan's noisy... this is subjective but I don't think it's a problem based on my usage so far.  Here's a video showing it powering up, initially running the fan, and booting to the desktop environment in real time:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/_79nXUG4Y4Y" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/_79nXUG4Y4Y?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Now I have a Pi I can leave on my desk without fear of dust getting in it, and run for a long time as it's got active cooling, I'll aim to use it to develop future coding projects that appear on this site... and update this article with thoughts on how it performs in that role.

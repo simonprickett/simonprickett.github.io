@@ -49,7 +49,7 @@ We'll need to remember this set of states for later, but here's a GIF of what th
 My aim was to see if I could quickly go from no experience to a working traffic light sequence.  If you'd prefer to see how to do this as a video tutorial, I made one as I went along...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/bkJuzFdnLUg" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/bkJuzFdnLUg?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ## Getting Started
@@ -237,7 +237,7 @@ Node RED will then start at the ingest node, wait the 0.1 seconds we configured,
 Now you've read about how this example was built, you might want to watch the video version of this build where you can see me perform each complete step:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/bkJuzFdnLUg" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/bkJuzFdnLUg?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ---

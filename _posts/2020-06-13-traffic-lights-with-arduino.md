@@ -144,7 +144,7 @@ In both cases, don't forget to also choose the right USB port which should be th
 Once deployed, the Arduino should restart and being executing the code... if all is well you should see the traffic lights operating in the right sequence!
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/LWPLDHDKhTo" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/LWPLDHDKhTo?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ---

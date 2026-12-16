@@ -69,7 +69,7 @@ That's all there is to it!
 Here's a quick demo video showing this setup in use to report when a car passes through the sensor... this is something I want to do more of in the larger project I'm working on, but more on that later!
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/GdG2f0BwgtQ" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/GdG2f0BwgtQ?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ---

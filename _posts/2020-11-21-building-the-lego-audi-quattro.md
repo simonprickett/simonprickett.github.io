@@ -13,7 +13,7 @@ Building the kit was a nice way to spend an hour or so, and Lego provide great i
 The kit has two separate parts bags, so I filmed the build in two takes - one for bag one, the other for bag two.  Here's the finished video:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/WaYKTL15rSA" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/WaYKTL15rSA?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 And here's some still pictures of the finished product:

@@ -16,7 +16,7 @@ The water is very salty, salinity is increasing as more water evaporates exposin
 If you want to see a good documentary about what's happening around the Salton Sea, and meet some of the locals that remember when the area had busy towns and huge volumes of tourists, check out KQED's "Plagues and Pleasures on the Salton Sea" below.  It's a little old now, but still relevant.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/8TjGAWxL23c" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/8TjGAWxL23c?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 The Verge wrote about the growing dust storm issues as the Sea dries out back in 2018, [this article](https://www.theverge.com/2018/6/6/17433294/salton-sea-crisis-drying-up-asthma-toxic-dust-pictures) provides some background on that.
@@ -28,7 +28,7 @@ The town of Niland is getting more and more run down as people leave and buildin
 As you leave Niland to head North up the Eastern shore of the Salton Sea, the freight railroad tracks are next to the road.  I like to stop here and watch the huge freight trains pass by, but didn't have time for this today.  This video I found shows what they're like, particularly at sunset when you can see the Sea and the mountains too (I set the video to start at a time where you can see this):
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/i9Yej1fDl7c?start=230" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/i9Yej1fDl7c?start=230&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 I drove to Bombay Beach from Niland, and passed through the immigration checkpoint that Border Patrol operate on the only road between the two - you drive into an open barn style building and they ask you questions and / or check the car.  As there was no traffic around, I was thinking they might spend some time talking to me, but I just got asked where I was going and waved on.

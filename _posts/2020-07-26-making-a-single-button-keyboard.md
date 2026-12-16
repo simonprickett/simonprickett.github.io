@@ -186,7 +186,7 @@ This process could be a whole article of its own - fortunately it's all document
 Here's a demo of the final setup working its magic...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/3G6DJA5bpWE" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/3G6DJA5bpWE?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ## Stuff You Need to Make One

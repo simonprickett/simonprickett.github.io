@@ -12,7 +12,7 @@ At Conectric we recently launched our new IoT Gateway product with an accompanyi
 We also produced a video run through of how to set up the motion sensor with Slack and our Node.js SDK. The video shows this with Mac OS, but the same process applies on Windows and Linux too (including Raspberry Pi with Raspbian OS):
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/-Y-HHBAmI58" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/-Y-HHBAmI58?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Let’s look at how to quickly get setup and running...
@@ -178,7 +178,7 @@ npm start
 Insert the Conectric router into an open USB port, add batteries to the motion sensor and create some movement...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/-Y-HHBAmI58?start=413" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/-Y-HHBAmI58?start=413&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 The sensor detects activity in the area and a message is sent over the mesh network to the USB router. The SDK invokes the callback function whose logic runs and posts a message to Slack. Slack then displays that message in the configured channel.

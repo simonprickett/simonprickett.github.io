@@ -20,7 +20,7 @@ This was the fifth project in my [Things on Thursdays IoT live streaming series]
 {% include coffee-cta.html %}
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Gzp9nLkqadg?start=33" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Gzp9nLkqadg?start=33&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 * [Source code for this project on GitHub](https://github.com/simonprickett/phewap)

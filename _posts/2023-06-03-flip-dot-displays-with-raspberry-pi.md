@@ -10,7 +10,7 @@ Flip dot displays were a popular way of displaying destination information on bu
 The [Raspberry Pint Meetup Group](https://www.youtube.com/@raspberrypint8669/videos) invited me to talk about how flip dot displays work at one of their hybrid meetup events.  I've embeeded the video of my talk below - this article is a transcript of the talk with images of the slide deck throughout and a list of resources at the end.  Enjoy!
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/xSsINHL9COE?start=12" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/xSsINHL9COE?start=12&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 {% include coffee-cta.html %}
@@ -249,7 +249,7 @@ Somebody else in Telford saw mine, and they've bought one and replicated the who
 You might have seen this guy - he's called Sam Battle, he's known as ["Look Mum No Computer"](https://www.youtube.com/@LOOKMUMNOCOMPUTER/videos).  He does synthesizer stuff and he also does electronics projects.  He built one of these for a makers giveaway at Christmas - it's a sort of etch a sketch:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/5gilhOpXEUk?start=537" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/5gilhOpXEUk?start=537&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 The video's sped up a little but with these smaller versions of the sign you can do faster updates because there's just less stuff going down the bus and it takes less time to ripple it across the screen.

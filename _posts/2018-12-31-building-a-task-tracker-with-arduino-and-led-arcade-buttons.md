@@ -18,7 +18,7 @@ I really liked this idea, and it got me thinking about building something like i
 Before diving into the build details let’s take a quick look at the finished product:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/BcS5LLRLeBo" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/BcS5LLRLeBo?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ## Hardware

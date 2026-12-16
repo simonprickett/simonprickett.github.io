@@ -15,7 +15,7 @@ I wanted to take my previous Visual Bloom Filter project and enhance it so that,
 This was the first project in my [Things on Thursdays IoT live streaming series](/things-on-thursdays-livestreams/).  In the first episode which also served as a series introduction for Things on Thursdays, I built a simple fake Redis server in Python that implemented some of the Redis Set data type commands.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/1F2nmm2jBjA?start=25" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/1F2nmm2jBjA?start=25&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 {% include coffee-cta.html %}
@@ -28,7 +28,7 @@ This was the first project in my [Things on Thursdays IoT live streaming series]
 In the first full episode dedicated to this project, I walked through my pre-existing Visual Bloom Filter project that uses a Raspberry Pi and a Pimoroni Unicorn Hat LED matrix.  The code is in Python.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/uyjAFP73ttI?start=25" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/uyjAFP73ttI?start=25&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 * [Visual Bloom Filter article](https://simonprickett.dev/visual-bloom-filter-with-raspberry-pi/).
@@ -38,7 +38,7 @@ In the first full episode dedicated to this project, I walked through my pre-exi
 In the second episode, I combined the fake Redis server that I made in the "Series Introduction" stream with the Visual Bloom Filter project, creating a Visual Bloom Filter than can be used from any Redis client.  I demonstrated usage with the redis-cli and Node Redis client for Node.js.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Ym4g5iti3bo?start=25" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Ym4g5iti3bo?start=25&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 * [Source code for this project on GitHub](https://github.com/simonprickett/redis-compatible-bloom-filter)

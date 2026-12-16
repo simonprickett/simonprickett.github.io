@@ -13,7 +13,7 @@ You might consider using Server Sent Events when you have some rapidly updating 
 Here's a video of me presenting this material at San Diego JavaScript Meetup's Fundamental JS event on 25th June 2020 - remotely due to the pandemic at the time.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/eg9qvwBT8LA" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/eg9qvwBT8LA?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ## Architecture

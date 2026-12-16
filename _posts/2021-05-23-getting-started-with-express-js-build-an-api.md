@@ -10,7 +10,7 @@ Express is a popular framework for Node.js, intended for use in building web app
 I'll cover the concepts at a high level in this article.  For a complete tutorial, watch the video below:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Z04bkB7g36E" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Z04bkB7g36E?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ## What We'll Build

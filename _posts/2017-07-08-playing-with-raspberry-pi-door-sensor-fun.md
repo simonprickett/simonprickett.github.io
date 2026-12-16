@@ -147,7 +147,7 @@ while True:
 We detect a change in the door sensor state by remembering its state from the previous loop iteration and comparing it to that of the current iteration. The sensor should “close” and “open” as the car (our door here) is moved towards then away from the sensor:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/ln49tw1ok0I" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/ln49tw1ok0I?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 We’re now able to monitor whether or not the car’s "parked" and set the lights to show the space as occupied or available. This isn’t how we’d do a real parking system as it requires the car to have a magnetic tag on it, but it makes for an easier demo of how to work with the door sensor than attaching it to a door :)
@@ -201,7 +201,7 @@ while True:
 The end result of this is that we now have two independently monitored parking spaces...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Mt5skba2V2s" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Mt5skba2V2s?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Hopefully you found this a fun use of some simple hardware components.  If you want to grab the complete code and use it yourself, it’s [available on GitHub](https://github.com/simonprickett/pidoorsensor).

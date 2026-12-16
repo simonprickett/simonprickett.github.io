@@ -40,43 +40,43 @@ From chatting to them I also found out that you can buy Hanover flip dot display
 In the first episode I begin the project by demonstrating how to figure out to see which planes are passing by using a software defined radio USB stick, Redis and Node.js.  I cover receiving data from the radio, decoding it, and storing it in Redis Hashes.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/TCTej1uihG4?start=21" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/TCTej1uihG4?start=21&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 In the second episode, I start adding detail to the data obtained from the radio by calling the FlightAware API.  I show how to use Redis as a queue to schedule calls to the API and how to use caching to prevent repeated calls that could cost money!
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Qu-_wvSJrdE?start=32" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Qu-_wvSJrdE?start=32&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 It's time to add a search index over our flight data in Redis and that's the topic for episode 3.  I show how to use the search capabilities of Redis Stack to query the flight data in different ways - we'll use this in the next episode to write a notifier component.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/IEx2WgWdhIA?start=23" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/IEx2WgWdhIA?start=23&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 During episode 4 I look at writing a RediSearch aggregate query to find the most recently updated widebody aircraft flight passing by, then use Redis Pub/Sub to notify front ends of its details.  
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/fYnrNqSgqR4?start=25" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/fYnrNqSgqR4?start=25&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 In episode 5, I finally use the big mechanical flip dot bus display that sits behind me on all of my livesstreams, and build a flight notification component with it.  I demonstrate the use of Redis Pub/Sub and show code in Node.js running on a Raspberry Pi 3.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/i8grA5fsbdM?start=23" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/i8grA5fsbdM?start=23&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Episode 6 is the final one for this project.  I use a Pimoroni Badger 2040W and MicroPython to build a second flight display that consumes a Redis Stream.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/RROQA0QOq0k" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/RROQA0QOq0k?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 In a later bonus episode, I demonstrated how to use both deterministic and probabilistic data structures in Redis to gather statistics about the planes and airlines passing by...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/ttXq_E4Galw" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/ttXq_E4Galw?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Resources for this project:
