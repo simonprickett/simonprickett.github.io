@@ -33,7 +33,12 @@
         replayScript.onload = function () {
             window.GrafanaFaroWebSdk.faro.instrumentations.add(
                 new window.GrafanaFaroInstrumentationReplay.ReplayInstrumentation({
-                    blockSelector: '.grafana-block, img, picture, svg, video, audio, canvas, iframe, object, embed, input[type="hidden"]',
+                    // Faro masks ALL text by default (maskTextSelector: '*'). This is a public site,
+                    // so only mask text that is explicitly marked with the .grafana-mask class.
+                    maskTextSelector: '.grafana-mask',
+                    // Input values stay masked (Faro's default maskAllInputs: true).
+                    // Only block explicitly marked elements and hidden inputs.
+                    blockSelector: '.grafana-block, input[type="hidden"]',
                     ignoreSelector: '.grafana-ignore'
                 })
             );
