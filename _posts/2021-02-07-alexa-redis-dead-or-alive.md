@@ -10,7 +10,7 @@ I often find that I build an Alexa skill whenever I want to play around with an 
 Here's a demo of the finished article running in the Alexa Developer Console:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/hRaeTzdxrY0" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/hRaeTzdxrY0?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 {% include coffee-cta.html %}
@@ -158,7 +158,7 @@ The skill code can be tested directly in the Alexa Developer Console, you don't 
 Alexa's responses appear in the console, and if you have the volume turned up, they're also spoken for you. Here's an example run through session:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/hRaeTzdxrY0" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/hRaeTzdxrY0?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Logs from the Lambda function appear in Cloudwatch Logs, accessible from the "Code" tab. it's probably worth having that open in another browser window to save on back and forth when debugging.
@@ -168,7 +168,7 @@ Logs from the Lambda function appear in Cloudwatch Logs, accessible from the "Co
 Without releasing your skill to the public, you can test it on Echo devices that are linked to your Amazon account.  Here's me trying it out with my actual device:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/cOkopArqzls" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/cOkopArqzls?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ## Try it Yourself!

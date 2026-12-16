@@ -10,7 +10,7 @@ Here at [Conectric](http://www.conectric.com) we’re excited to announce the la
 We’ve worked hard to create something that allows you to go from unboxing to a functional mesh network with wireless sensors deployed in a matter of minutes. Our introductory video provides a high level overview of how easy this is to use:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/aPfZNUkFKBM" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/aPfZNUkFKBM?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 In this article, we’ll take a look at the product’s hardware and software components which have been designed from the ground up to work seamlessly together.

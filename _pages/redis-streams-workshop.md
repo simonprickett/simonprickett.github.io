@@ -20,7 +20,7 @@ permalink: "/redis-streams-workshop/"
             {% include coffee-cta.html %}
             <p>And here's a video version of the workshop for your enjoyment!</p>
             <div class="embed-responsive embed-responsive-16by9">
-               <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/q2UOkQmIo9Q" allowfullscreen></iframe>
+               <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/q2UOkQmIo9Q?enablejsapi=1" allowfullscreen></iframe>
             </div><br/>
          </div>
    </div>

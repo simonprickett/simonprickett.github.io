@@ -12,7 +12,7 @@ At Conectric we recently launched our new IoT Gateway product with an accompanyi
 We also produced a video run through of how to set up the switch sensor with Twilio and our Node.js SDK. The video shows this with Mac OS, but the same process applies on Windows and Linux too (including Raspberry Pi with Raspbian OS):
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/DUtsAtwSciM" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/DUtsAtwSciM?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Let’s look at how to quickly get setup and running...
@@ -185,7 +185,7 @@ npm start
 Insert the Conectric router into an open USB port, insert the battery into the switch sensor, mount it on the door frame then open the door...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/DUtsAtwSciM?start=330" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/DUtsAtwSciM?start=330&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 The sensor detects that the two magnets have moved away from each other and a message is sent over the mesh network to the USB router. The SDK invokes the callback function whose logic runs and posts a message to Twilio. Twilio then takes care of sending an SMS to the destination phone number.

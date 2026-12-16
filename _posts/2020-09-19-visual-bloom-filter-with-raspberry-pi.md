@@ -24,7 +24,7 @@ While researching this topic, I found a really good interactive Bloom filter dem
 Before running you through how it all works, here's a video demonstration of the finished product...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/iwypvxt4K0I" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/iwypvxt4K0I?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 ## Stuff You Need to Make One

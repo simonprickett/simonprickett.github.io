@@ -12,7 +12,7 @@ At Conectric we recently launched our new IoT Gateway product with an accompanyi
 We also produced a video run through of how to set up the temperature sensor with Elasticsearch and our Node.js SDK. The video shows this with Mac OS, but the same process applies on Windows and Linux too (including Raspberry Pi with Raspbian OS):
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Vm5AMox7E8s" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Vm5AMox7E8s?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Let’s look at how to quickly get setup and running…
@@ -223,7 +223,7 @@ npm start
 Insert the Conectric router into an open USB port, install the battery in the temperature sensor and watch it start reporting data...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Vm5AMox7E8s?start=333" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Vm5AMox7E8s?start=333&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 The sensor periodically sends a `tempHumidity` message which is picked up by the router from the mesh network and decoded by the Node.js SDK. The callback function writes this to Elasticsearch, and the Grafana dashboard polls Elasticsearch and updates as the data arrives over time.

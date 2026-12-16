@@ -24,7 +24,7 @@ Pimoroni's excellent [GFX Pack](https://shop.pimoroni.com/products/pico-gfx-pack
 Here's a quick demo of the final MicroPython script running on the GFX Pack.  It wasn't a particularly good day for carbon intensity in the East Midlands region, so the backlight is red!
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/xRejaScBBcU?si=UVZegorOGzDUBo35" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/xRejaScBBcU?si=UVZegorOGzDUBo35&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 The display updates either automatically when the countdown bar across the bottom reaches the left hand corner, or manually whenever the "E" button on the GFX Pack is pressed.

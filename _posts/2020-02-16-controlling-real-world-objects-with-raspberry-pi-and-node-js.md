@@ -18,7 +18,7 @@ I wanted to demonstrate control of "real world" things, so rather than using low
 Here's a video of the front end being used to turn the lights on and off which then cuts to me presenting the project at the Meetup event, using Postman to control the lights by making calls to the Node.js API.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/0LopE58BIIQ" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/0LopE58BIIQ?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 Thanks to [Suze Shardlow](https://suze.dev) for capturing the video from the Meetup talk.

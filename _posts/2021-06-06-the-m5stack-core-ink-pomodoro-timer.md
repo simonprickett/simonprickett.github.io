@@ -21,7 +21,7 @@ This is a really nice self-contained unit with some buttons, an e-ink screen, a 
 I decided to use the Core Ink to make a Pomodoro timer as a gift to a loved one,  programming in C using the Arduino IDE.  I got my code onto it using the supplied USB C cable.  Here's what the final product looks like (sped up in the video): 
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/8_YdzONjkVY" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/8_YdzONjkVY?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 As you can see in the video, my version of the timer works like this...

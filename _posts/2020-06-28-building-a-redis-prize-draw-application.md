@@ -10,7 +10,7 @@ I decided to build a small application that would demonstrate some features of R
 This article isn't a complete explainer for how the application works, it's more of a look at the process and how the data is stored and managed in Redis.  So far, I've given the Meetup talk a couple of times - here's a video of me delivering it for [Women Who Code San Diego](https://www.womenwhocode.com/sandiego) in June 2020, using the Python codebase:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/iRY_D21rxVg" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/iRY_D21rxVg?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 In the video you'll see me using the free [RedisInsight](https://redislabs.com/redisinsight/) visualization and monitoring tool to inspect what's in Redis and run commands.

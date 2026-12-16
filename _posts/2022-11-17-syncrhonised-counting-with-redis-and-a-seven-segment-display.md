@@ -22,13 +22,13 @@ This was the fourth project in my [Things on Thursdays IoT live streaming series
 In this two week project I demonstrated how to count things using Redis, then synchronise multiple devices to display the current count.  In the first week, I looked at doing this for a web interface with Node.js and Express:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/NJyR8FKb9aI?start=8" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/NJyR8FKb9aI?start=8&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 In the second part of this two week project, I implemented an additional counter and display using arcade buttons, a TM1637 7 digit display and a Raspberry Pi 3.  I wrote this in Python.
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Ad7zHs5ViWw?start=22" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Ad7zHs5ViWw?start=22&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 * [Source code for this project on Github](https://github.com/simonprickett/redis-counter)

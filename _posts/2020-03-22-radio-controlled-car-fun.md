@@ -22,7 +22,7 @@ The fun thing with driving these cars outside is that they're so small compared 
 I had a lot of fun driving on paved and loose surfaces, enjoyed a couple of coffees, then cycled home and edited the footage together with iMovie on the Mac and uploaded it to YouTube.  Check it out...
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/THQAsccII28" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/THQAsccII28?enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 I'm thinking of doing more cycling / hobbies other than coding and electronics posts here, feel free to let me know what you think ([contact page](/contact))!

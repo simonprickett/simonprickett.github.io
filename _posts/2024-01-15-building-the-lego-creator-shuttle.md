@@ -31,7 +31,7 @@ And here's a picture of everything I bought once I'd got it all home.
 As with previous Lego builds I've documented on this site, I made a video showing how it came together.  Here's the finished product with the build process sped up to 3 minutes:
 
 <div class="embed-responsive embed-responsive-16by9">
-  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/oNYa7CJxuRA?si=Z6Jwt1s3ZM94a2MC" allowfullscreen></iframe>
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/oNYa7CJxuRA?si=Z6Jwt1s3ZM94a2MC&enablejsapi=1" allowfullscreen></iframe>
 </div><br/>
 
 And here's some still pictures of this set:

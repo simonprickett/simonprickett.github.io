@@ -18,6 +18,40 @@
             }
         });
 
+        // Custom events. These only fire for visitors who approved the banner on the real domain.
+        var faro = window.GrafanaFaroWebSdk.faro;
+
+        // Outbound link clicks. Query strings and fragments are dropped from the URL.
+        document.addEventListener("click", function (e) {
+            var link = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+            if (link && link.hostname && link.hostname !== location.hostname &&
+                (link.protocol === "http:" || link.protocol === "https:")) {
+                faro.api.pushEvent("outbound_link_click", {
+                    destination: link.origin + link.pathname,
+                    destination_host: link.hostname,
+                    page: location.pathname
+                });
+            }
+        });
+
+        // Site search. Records how many results came back and how long it took, but not the
+        // search term itself.
+        if (typeof window.lunr_search === "function") {
+            var originalLunrSearch = window.lunr_search;
+            window.lunr_search = function (term) {
+                var started = performance.now();
+                var result = originalLunrSearch.apply(this, arguments);
+                if (term) {
+                    faro.api.pushEvent("site_search", {
+                        result_count: String(document.querySelectorAll("#lunrsearchresults a .title").length),
+                        duration_ms: String(Math.round(performance.now() - started)),
+                        page: location.pathname
+                    });
+                }
+                return result;
+            };
+        }
+
         // Instrumentations must be added after the Web SDK has loaded and been initialized.
         var webTracingScript = document.createElement("script");
         webTracingScript.src = "https://unpkg.com/@grafana/faro-web-tracing@2/dist/bundle/faro-web-tracing.iife.js";
