@@ -32,7 +32,11 @@
     }
 
     if(readCookie('cookie-notice-dismissed')=='true') {
-        {% include ga.js %}
+        // Only send analytics / telemetry from the real site, not localhost or previews.
+        if (location.hostname === 'simonprickett.dev' || location.hostname === 'www.simonprickett.dev') {
+            {% include ga.js %}
+            {% include faro.js %}
+        }
     } else {
         document.getElementById('cookie-notice').style.display = 'block';
     }
