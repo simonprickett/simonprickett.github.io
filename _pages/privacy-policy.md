@@ -13,7 +13,7 @@ This website tracks basic information about visitors. This information includes,
 
 Where necessary, this website uses cookies to store information about a visitor’s preferences and history in order to better serve the visitor and/or present the visitor with customized content.
 
-Analytics and monitoring on this website (described below) only run after you click "Approve" on the notice shown at the bottom of the page. Your choice is remembered using a cookie for 31 days, after which you will be asked again. If you do not approve, Google Analytics and Grafana Faro are not loaded and no data is sent to them.
+Analytics and monitoring on this website (described below) only run after you click "Approve" on the notice shown when you first visit. If you click "Deny", Google Analytics and Grafana Faro are not loaded and no data is sent to them, and the site works the same. Your choice, either way, is remembered using a cookie for 31 days, after which you will be asked again. You can change your mind at any time: <a href="#" class="cookie-settings-link">change your cookie choice</a>.
 
 #### Advertisments and Other Third Parties
 

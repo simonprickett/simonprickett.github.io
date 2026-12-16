@@ -1,12 +1,35 @@
 <style>
-    #cookie-notice {z-index: 9999; padding: 0.5rem 1rem; display: none; text-align: center; position: fixed; bottom: 0; width: 100%; background: #222; color: rgba(255,255,255,1);}
-    #cookie-notice a {display: inline-block; cursor: pointer; margin-left: 0.5rem;}
-    @media (max-width: 767px) {
-        #cookie-notice span {display: block; padding-top: 3px; margin-bottom: 1rem;}
-        #cookie-notice a {position: relative; bottom: 4px;}
-    }
+    #cookie-notice {display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 9999; align-items: center; justify-content: center; padding: 1rem; background: rgba(0,0,0,0.75); overflow-y: auto;}
+    #cookie-notice.open {display: flex;}
+    #cookie-notice .cookie-dialog {max-width: 32rem; width: 100%; padding: 1.75rem; background: #222; color: #fff; border-radius: 0.5rem; box-shadow: 0 0.5rem 2rem rgba(0,0,0,0.5); text-align: center;}
+    #cookie-notice h2 {font-size: 1.4rem; margin: 0 0 0.75rem; color: #fff;}
+    #cookie-notice p {margin: 0 0 1.25rem;}
+    #cookie-notice .cookie-buttons {display: flex; flex-direction: column; align-items: center; gap: 0.6rem;}
+    #cookie-notice .cookie-buttons .btn {cursor: pointer;}
+    #cookie-notice #cookie-notice-accept {width: 100%; max-width: 16rem;}
+    #cookie-notice #cookie-notice-deny {font-size: 0.75rem; padding: 0.1rem 0.6rem;}
+    #cookie-notice .btn-outline-secondary {color: rgba(255,255,255,0.75); border-color: rgba(255,255,255,0.35);}
+    #cookie-notice .btn-outline-secondary:hover {color: #fff; background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.6);}
+    #cookie-notice .cookie-more {display: inline-block; margin-top: 1rem; color: rgba(255,255,255,0.8); text-decoration: underline;}
+    /* On the privacy policy page, don't block the content people came to read: use a bottom bar. */
+    #cookie-notice.bar {top: auto; bottom: 0; height: auto; padding: 0; background: none; overflow: visible;}
+    #cookie-notice.bar .cookie-dialog {max-width: none; border-radius: 0; padding: 0.75rem 1rem;}
+    #cookie-notice.bar h2 {display: none;}
+    #cookie-notice.bar p {margin-bottom: 0.75rem;}
+    #cookie-notice.bar .cookie-more {margin-top: 0.5rem;}
+    body.cookie-modal-open {overflow: hidden;}
 </style>
-<div id="cookie-notice"><span>simonprickett.dev uses Google Analytics, and Grafana Faro for performance monitoring and session replay, to understand how the site is used.</span><a id="cookie-notice-accept" class="btn btn-primary btn-sm">Approve</a><a href="/privacy" class="btn btn-primary btn-sm">More info</a></div>
+<div id="cookie-notice" role="dialog" aria-modal="true" aria-labelledby="cookie-notice-title" aria-describedby="cookie-notice-text">
+    <div class="cookie-dialog">
+        <h2 id="cookie-notice-title">Cookies &amp; analytics</h2>
+        <p id="cookie-notice-text">simonprickett.dev uses Google Analytics, and Grafana Faro for performance monitoring and session replay, to understand how the site is used. Please choose whether to allow this. The site works the same either way.</p>
+        <div class="cookie-buttons">
+            <button type="button" id="cookie-notice-accept" class="btn btn-primary">Approve</button>
+            <button type="button" id="cookie-notice-deny" class="btn btn-outline-secondary">Deny</button>
+        </div>
+        <a href="/privacy/" class="cookie-more">More info</a>
+    </div>
+</div>
 <script>
     function createCookie(name,value,days) {
         var expires = "";
@@ -31,19 +54,62 @@
         createCookie(name,"",-1);
     }
 
-    if(readCookie('cookie-notice-dismissed')=='true') {
+    var cookieNotice = document.getElementById('cookie-notice');
+    var cookieChoice = readCookie('cookie-notice-dismissed');
+    var cookieLastFocus = null;
+
+    function openCookieNotice() {
+        cookieLastFocus = document.activeElement;
+        // The privacy policy page gets a bottom bar rather than a blocking modal.
+        var onPrivacyPage = location.pathname.replace(/\/+$/, '') === '/privacy';
+        cookieNotice.classList.toggle('bar', onPrivacyPage);
+        cookieNotice.classList.add('open');
+        if (!onPrivacyPage) {
+            document.body.classList.add('cookie-modal-open');
+        }
+        document.getElementById('cookie-notice-accept').focus();
+    }
+    function closeCookieNotice() {
+        cookieNotice.classList.remove('open');
+        document.body.classList.remove('cookie-modal-open');
+        if (cookieLastFocus && cookieLastFocus.focus) { cookieLastFocus.focus(); }
+    }
+
+    if (cookieChoice == 'true') {
         // Only send analytics / telemetry from the real site, not localhost or previews.
         if (location.hostname === 'simonprickett.dev' || location.hostname === 'www.simonprickett.dev') {
             {% include ga.js %}
             {% include faro.js %}
         }
-    } else {
-        document.getElementById('cookie-notice').style.display = 'block';
+    } else if (cookieChoice != 'false') {
+        // No choice made yet: ask, and keep asking on every page until they do.
+        openCookieNotice();
     }
+
     document.getElementById('cookie-notice-accept').addEventListener("click",function() {
         createCookie('cookie-notice-dismissed','true',31);
-        document.getElementById('cookie-notice').style.display = 'none';
+        closeCookieNotice();
         location.reload();
     });
+    document.getElementById('cookie-notice-deny').addEventListener("click",function() {
+        createCookie('cookie-notice-dismissed','false',31);
+        closeCookieNotice();
+        // If analytics was previously approved in this page load, a reload stops it.
+        if (cookieChoice == 'true') { location.reload(); }
+    });
 
+    // Keep keyboard focus inside the modal while it is open (Escape deliberately does not dismiss it).
+    cookieNotice.addEventListener('keydown', function(e) {
+        if (e.key !== 'Tab' || !cookieNotice.classList.contains('open') || cookieNotice.classList.contains('bar')) { return; }
+        var items = cookieNotice.querySelectorAll('button, a[href]');
+        var first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+
+    // Lets a link elsewhere on the site (e.g. the privacy policy) reopen the choice.
+    document.addEventListener('click', function(e) {
+        var t = e.target && e.target.closest ? e.target.closest('.cookie-settings-link') : null;
+        if (t) { e.preventDefault(); openCookieNotice(); }
+    });
 </script>
