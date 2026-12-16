@@ -13,9 +13,21 @@ This website tracks basic information about visitors. This information includes,
 
 Where necessary, this website uses cookies to store information about a visitor’s preferences and history in order to better serve the visitor and/or present the visitor with customized content.
 
+Analytics and monitoring on this website (described below) only run after you click "Approve" on the notice shown at the bottom of the page. Your choice is remembered using a cookie for 31 days, after which you will be asked again. If you do not approve, Google Analytics and Grafana Faro are not loaded and no data is sent to them.
+
 #### Advertisments and Other Third Parties
 
 There are no third party advertisments served on this site.  I use Google Analytics to track visitor activities on this website in order to improve the quality of the content presented here. 
+
+#### Performance Monitoring and Session Replay
+
+I use Grafana Faro, part of Grafana Cloud, to understand how this website performs and how it is used. If you approve the notice, Faro collects:
+
+* Page load and performance timings, and errors that occur in your browser.
+* Basic information about your browser and device, and the pages you visit on this site.
+* A session replay: a recording of how you interact with a page, including what is displayed, mouse movement, clicks and scrolling. The text and images on the pages are visible in the recording. The values you type into any form field (such as the search box) are masked and are not recorded.
+
+Faro uses your browser's storage to keep a random session identifier so that activity within a visit can be grouped together. It is not used to identify you personally, and I do not attempt to do so. This data is sent to and stored in Grafana Cloud and is used for monitoring the site and for demonstrating frontend observability. It is collected only on {{site.name}} and not when the site is run locally.
 
 #### Links to Third Party Websites
 
@@ -33,4 +45,4 @@ I reserve the right to update or change my Privacy Policy at any time and you sh
 
 #### Contact Information
 
-For any questions or concerns regarding the privacy policy, please [contact us here]({{site.baseurl}}/contact/).
+For any questions or concerns regarding the privacy policy, please [contact me here]({{site.baseurl}}/contact/).
