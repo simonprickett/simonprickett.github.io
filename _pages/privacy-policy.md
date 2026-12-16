@@ -27,7 +27,7 @@ I use Grafana Faro, part of Grafana Cloud, to understand how this website perfor
 * Basic information about your browser and device, and the pages you visit on this site.
 * A session replay: a recording of how you interact with a page, including what is displayed, mouse movement, clicks and scrolling. The text and images on the pages are visible in the recording. The values you type into any form field (such as the search box) are masked and are not recorded.
 
-Faro uses your browser's storage to keep a random session identifier so that activity within a visit can be grouped together. It is not used to identify you personally, and I do not attempt to do so. This data is sent to and stored in Grafana Cloud and is used for monitoring the site and for demonstrating frontend observability. It is collected only on {{site.name}} and not when the site is run locally.
+Faro uses your browser's storage to keep a random session identifier so that activity within a visit can be grouped together. It is not used to identify you personally, and I do not attempt to do so. This data is sent to and stored in Grafana Cloud, where it is kept for 30 days, and is used for monitoring the site and for demonstrating frontend observability. It is collected only on {{site.name}} and not when the site is run locally.
 
 #### Links to Third Party Websites
 
